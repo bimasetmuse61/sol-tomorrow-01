@@ -1,7 +1,7 @@
 """SOL Tomorrow: The Sharpest Call Wins.
 
 Writes one short Solana price call for tomorrow, Friday Dec 5
-(the text below is 211 characters, two sentences) to
+(the text below is 212 characters, two sentences) to
 /output/entry.txt: a specific forecast price, the market thesis
 behind it, and the invalidation level that would prove it wrong.
 Deterministic, standard library only, no network, no randomness.
